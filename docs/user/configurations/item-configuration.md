@@ -27,6 +27,7 @@ Example_Item:
   
   Options:
     HideTooltip: <Boolean> # (1.21+) Hide all tooltips from the item
+    KeepOnDeath: <Boolean> # Keep the item in your inventory after death
   
   Abilities:               # This Map Array is called Ability Attributes
   - <Attribute>
@@ -59,4 +60,13 @@ When enabled, this option hides all tooltips from the item (e.g. lore, attribute
 ```yaml
 Options:
   HideTooltip: true
+```
+
+### KeepOnDeath
+
+When you death, the item will still in your inventory instead of dropping.
+
+```yaml
+Options:
+  KeepOnDeath: true
 ```
