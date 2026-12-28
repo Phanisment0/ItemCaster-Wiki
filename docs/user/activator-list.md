@@ -72,8 +72,8 @@ give @s stick[minecraft:custom_data={
 | `TOGGLE_SNEAK`                   | Triggered when the player toggles sneaking (on/off).                                                                                           |
 | `SNEAK`                          | Triggered when the player starts sneaking.                                                                                                     |
 | `UNSNEAK`                        | Triggered when the player stops sneaking.                                                                                                      |
-| `SHIELD_DISABLED`                |                                                                                                                                                |
-| `STOP_USE_ITEM`                  |                                                                                                                                                |
+| `SHIELD_DISABLED`                | Triggered when the player's shield is disabled (e.g., by an axe attack).                                                                       |
+| `STOP_USE_ITEM`                  | Triggered when the player stops using the held item (e.g., releasing a bow or stopping shield blocking).                                       |
 | `CONSUME`                        | Triggered when the item is consumed (e.g., food or potion).                                                                                    |
 | `BOW_SHOOT`                      | Triggered when the player shoots a bow.                                                                                                        |
 | `DEATH`                          | Triggered when the player dies.                                                                                                                |
@@ -83,13 +83,13 @@ give @s stick[minecraft:custom_data={
 | `CHANGE_WORLD`                   | Triggered when the player change dimension/world.                                                                                              |
 | `ITEM_BREAK`                     | Triggered when the item breaks due to durability.                                                                                              |
 | `FISHING`                        | Triggered when the player uses a fishing rod.                                                                                                  |
-| `FISH_BITE`                      |                                                                                                                                                |
-| `FISH_CAUGHT_ENTITY`             |                                                                                                                                                |
-| `FISH_CAUGHT_FISH`               |                                                                                                                                                |
-| `FISH_FAILED_ATTEMPT`            |                                                                                                                                                |
-| `FISH_FISHING`                   |                                                                                                                                                |
-| `FISH_IN_GROUND`                 |                                                                                                                                                |
-| `FISH_REEL_IN`                   |                                                                                                                                                |
+| `FISH_BITE`                      | Triggered when a fish bites the fishing hook and the bobber is ready to be reeled in.                                                          |
+| `FISH_CAUGHT_ENTITY`             | Triggered when the player catches or hooks an entity using a fishing rod.                                                                      |
+| `FISH_CAUGHT_FISH`               | Triggered when the player successfully catches a fish or other fishing loot.                                                                   |
+| `FISH_FAILED_ATTEMPT`            | Triggered when the player fails to catch a fish after a bite.                                                                                  |
+| `FISH_FISHING`                   | Triggered when the player casts a fishing rod.                                                                                                 |
+| `FISH_IN_GROUND`                 | Triggered when the fishing hook lands or gets stuck in the ground.                                                                             |
+| `FISH_REEL_IN`                   | Triggered when the player reels in the fishing rod without successfully catching anything.                                                     |
 | `TOGGLE_SPRINT`                  | Triggered when the player toggles sprinting (on/off).                                                                                          |
 | `SPRINT`                         | Triggered when the player starts sprinting.                                                                                                    |
 | `UNSPRINT`                       | Triggered when the player stops sprinting.                                                                                                     |
@@ -97,21 +97,20 @@ give @s stick[minecraft:custom_data={
 | `BLOCK_BREAK`                    | Triggered when the player breaks a block.                                                                                                      |
 | `BLOCK_DAMAGED`                  | Triggered when the player starts damaging a block.                                                                                             |
 | `BLOCK_STOP_DAMAGED`             | Triggered when the player stops damaging a block.                                                                                              |
-| `ARMOR_CHANGE`                   |                                                                                                                                                |
-| `ELYRA_BOOST`                    |                                                                                                                                                |
+| `ARMOR_CHANGE`                   | Triggered when the player equips, unequips, or changes an armor piece.                                                                         |
+| `ELYRA_BOOST`                    | Triggered when the player receives an Elytra boost (e.g., using a firework rocket while gliding).                                              |
 | `TELEPORT`                       | Triggered when the player teleports.                                                                                                           |
-| `TELEPORTED_BY_CHORUS_FRUIT`     |                                                                                                                                                |
-| `TELEPORTED_BY_COMMAND`          |                                                                                                                                                |
-| `TELEPORTED_BY_DISMOUNT`         |                                                                                                                                                |
-| `TELEPORTED_BY_END_GATEWAY`      |                                                                                                                                                |
-| `TELEPORTED_BY_END_PORTAL`       |                                                                                                                                                |
-| `TELEPORTED_BY_ENDER_PEARL`      |                                                                                                                                                |
-| `TELEPORTED_BY_EXIT_BED`         |                                                                                                                                                |
-| `TELEPORTED_BY_NETHER_PORTAL`    |                                                                                                                                                |
-| `TELEPORTED_BY_PLUGIN`           |                                                                                                                                                |
-| `TELEPORTED_BY_SPECTATE`         |                                                                                                                                                |
-| `TELEPORTED_BY_UNKNOWN`          |                                                                                                                                                |
-| `CHANGE_WORLD`                   |                                                                                                                                                |
+| `TELEPORTED_BY_COMMAND`          | Triggered when the player teleports using a command.                                                                                           |
+| `TELEPORTED_BY_DISMOUNT`         | Triggered when the player is teleported after dismounting an entity.                                                                           |
+| `TELEPORTED_BY_END_GATEWAY`      | Triggered when the player teleports through an End Gateway.                                                                                    |
+| `TELEPORTED_BY_END_PORTAL`       | Triggered when the player enters an End Portal.                                                                                                |
+| `TELEPORTED_BY_ENDER_PEARL`      | Triggered when the player teleports using an Ender Pearl.                                                                                      |
+| `TELEPORTED_BY_EXIT_BED`         | Triggered when the player is teleported after leaving a bed.                                                                                   |
+| `TELEPORTED_BY_NETHER_PORTAL`    | Triggered when the player travels through a Nether Portal.                                                                                     |
+| `TELEPORTED_BY_PLUGIN`           | Triggered when the player is teleported by a plugin.                                                                                           |
+| `TELEPORTED_BY_SPECTATE`         | Triggered when the player teleports by switching their spectator target.                                                                       |
+| `TELEPORTED_BY_UNKNOWN`          | Triggered when the player is teleported by an unknown or unspecified cause.                                                                    |
+| `CHANGE_WORLD`                   | Triggered when the player is changing world or dimension.                                                                                      |
 | `TICK`                           | Triggered every tick while the item is in hand.                                                                                                |
 | `SIGNAL`                         | Triggered by signal form mechanic [`signal`](https://git.mythiccraft.io/mythiccraft/MythicMobs/-/wikis/skills/mechanics/signal) in MythicMobs. |
 | `CHANGE_SLOT_0`                  | Triggered when the player hotbar is moved to 0                                                                                                 |
